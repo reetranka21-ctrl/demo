@@ -1,0 +1,6 @@
+{
+  "name": "BEAU CAFÉ",
+  "description": "A premium artisanal café website with online ordering, table reservations, interactive menus, and dining management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
